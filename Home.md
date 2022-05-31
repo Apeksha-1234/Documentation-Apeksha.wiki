@@ -1,3 +1,7 @@
+#Table of Contents
+1.[Main Title](#Documentation-Heading)
+2.[My Sub Title](#Sub-Title)
+
 # Documentation Heading
 
 ## Sub-Title
