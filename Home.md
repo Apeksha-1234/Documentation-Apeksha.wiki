@@ -9,6 +9,8 @@ Documention Body
 |Apeksha|Patil|123|a@gmail.com|
 
 Image
+![Computer Image](https://github.com/Apeksha-1234/Documentation-Apeksha/blob/main/Computer.jpg)
+
 
 
 
