@@ -1,6 +1,6 @@
-#Table of contents
-1. [Overview](Overview)
-2. [Search Steps](Steps-to-search-calculator)
+# Table of contents
+1. [Overview](#Overview)
+2. [Search Steps](#Steps-to-search-calculator-on-mobile)
 
 # Mobile Calculator
 ## Overview
